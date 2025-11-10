@@ -1,0 +1,100 @@
+:root {
+  --base-100: #ffffff !important;  /* White background */
+  --base-200: #f1f5f9 !important;  /* Light gray */
+  --base-300: #e2e8f0 !important;  /* Lighter gray */
+  .dark { display: none !important; }
+}
+
+/* Plus Jakarta Sans Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+/* Manrope */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+@import "tailwindcss";
+@plugin "daisyui";
+
+.plus-jakarta-sans-extrabold{
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.plus-jakarta-sans-extrabold2{
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 38px;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.plus-jakarta-sans-extrabold3{
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.plus-jakarta-sans-extrabold4{
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.plus-jakarta-sans-medium{
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.plus-jakarta-sans-medium2{
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.plus-jakarta-sans-bold{
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+.plus-jakarta-sans-regular{
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.plus-jakarta-sans-semibold{
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.manrope-Extra-Bold {
+  font-family: "Manrope", sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.manrope-Medium {
+  font-family: "Manrope", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.manrope-Medium2 {
+  font-family: "Manrope", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  font-style: normal;
+}
